@@ -1,0 +1,234 @@
+{
+  "version": "2.0",
+  "lastUpdated": "2026-03-16T20:45:21.437Z",
+  "activeFeatures": [
+    "gf-ranking-app",
+    "web",
+    "scoring",
+    "data",
+    "ui",
+    "charts",
+    "evaluate",
+    "compare",
+    "[id]",
+    "ranking"
+  ],
+  "primaryFeature": "gf-ranking-app",
+  "features": {
+    "gf-ranking-app": {
+      "phase": "design",
+      "status": "in-progress",
+      "startedAt": "2026-03-16T00:00:00.000Z",
+      "planDoc": "docs/01-plan/features/gf-ranking-app.plan.md",
+      "requirementsDoc": "docs/01-plan/requirements.md",
+      "designDoc": "docs/02-design/features/gf-ranking-app.design.md"
+    },
+    "web": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-03-16T19:19:33.435Z",
+        "lastUpdated": "2026-03-16T19:22:08.370Z"
+      },
+      "lastFile": "/Users/slee1005/GFRankingApps/web/app/layout.tsx"
+    },
+    "scoring": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-03-16T19:19:54.266Z",
+        "lastUpdated": "2026-03-16T19:19:54.266Z"
+      },
+      "lastFile": "/Users/slee1005/GFRankingApps/web/lib/scoring/powerScore.ts"
+    },
+    "data": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-03-16T19:20:37.676Z",
+        "lastUpdated": "2026-03-16T19:20:37.676Z"
+      },
+      "lastFile": "/Users/slee1005/GFRankingApps/web/lib/data/courses.ts"
+    },
+    "ui": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-03-16T19:20:54.765Z",
+        "lastUpdated": "2026-03-16T19:21:36.487Z"
+      },
+      "lastFile": "/Users/slee1005/GFRankingApps/web/components/ui/CourseCard.tsx"
+    },
+    "charts": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-03-16T19:21:15.012Z",
+        "lastUpdated": "2026-03-16T19:21:15.012Z"
+      },
+      "lastFile": "/Users/slee1005/GFRankingApps/web/components/charts/RadarChart.tsx"
+    },
+    "evaluate": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-03-16T19:39:17.222Z",
+        "lastUpdated": "2026-03-16T19:39:17.222Z"
+      },
+      "lastFile": "/Users/slee1005/GFRankingApps/web/app/evaluate/EvaluationForm.tsx"
+    },
+    "compare": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-03-16T19:45:20.947Z",
+        "lastUpdated": "2026-03-16T19:45:20.947Z"
+      },
+      "lastFile": "/Users/slee1005/GFRankingApps/web/app/compare/CompareClient.tsx"
+    },
+    "[id]": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-03-16T20:45:11.324Z",
+        "lastUpdated": "2026-03-16T20:45:11.324Z"
+      },
+      "lastFile": "/Users/slee1005/GFRankingApps/web/app/courses/[id]/page.tsx"
+    },
+    "ranking": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-03-16T20:45:21.437Z",
+        "lastUpdated": "2026-03-16T20:45:21.437Z"
+      },
+      "lastFile": "/Users/slee1005/GFRankingApps/web/app/ranking/page.tsx"
+    }
+  },
+  "pipeline": {
+    "currentPhase": 1,
+    "level": "Dynamic",
+    "phaseHistory": []
+  },
+  "session": {
+    "startedAt": "2026-03-16T00:00:00.000Z",
+    "onboardingCompleted": true,
+    "lastActivity": "2026-03-16T20:45:21.437Z"
+  },
+  "history": [
+    {
+      "timestamp": "2026-03-16T19:19:33.435Z",
+      "feature": "web",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-16T19:19:54.266Z",
+      "feature": "scoring",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-16T19:20:37.676Z",
+      "feature": "data",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-16T19:20:54.765Z",
+      "feature": "ui",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-16T19:21:03.500Z",
+      "feature": "ui",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-16T19:21:15.012Z",
+      "feature": "charts",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-16T19:21:24.843Z",
+      "feature": "ui",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-16T19:21:36.487Z",
+      "feature": "ui",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-16T19:22:08.370Z",
+      "feature": "web",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-16T19:39:17.222Z",
+      "feature": "evaluate",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-16T19:45:20.947Z",
+      "feature": "compare",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-16T20:45:11.324Z",
+      "feature": "[id]",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-16T20:45:21.437Z",
+      "feature": "ranking",
+      "phase": "do",
+      "action": "updated"
+    }
+  ]
+}

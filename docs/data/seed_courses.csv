@@ -1,0 +1,6 @@
+course_id,name,city,country,designer,year_built,par,yardage,course_rating,slope_rating,region
+1,Augusta National,Augusta,USA,Alister MacKenzie,1933,72,7545,78.1,137,North America
+2,Pebble Beach Golf Links,Pebble Beach,USA,Jack Neville,1919,72,7051,75.5,145,North America
+3,St Andrews Old Course,St Andrews,Scotland,Old Tom Morris,1552,72,7313,73.1,132,Europe
+4,Cypress Point Club,Pebble Beach,USA,Alister MacKenzie,1928,72,6536,72.5,136,North America
+5,Royal Melbourne West,Melbourne,Australia,Alister MacKenzie,1931,72,7055,74.5,138,Australia

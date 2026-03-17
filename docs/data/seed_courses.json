@@ -1,0 +1,107 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "name": "Augusta National",
+      "city": "Augusta",
+      "country": "USA",
+      "designer": "Alister MacKenzie",
+      "year_built": 1933,
+      "par": 72,
+      "yardage": 7545,
+      "course_rating": 78.1,
+      "slope_rating": 137,
+      "number_of_holes": 18,
+      "region": "North America",
+      "reference_scores": {
+        "base_difficulty": 18.2,
+        "strategy_score": 19.5,
+        "hazard_score": 11.0,
+        "physical_score": 14.0,
+        "immersion_score": 19.0,
+        "total_score": 81.7
+      }
+    },
+    {
+      "id": 2,
+      "name": "Pebble Beach Golf Links",
+      "city": "Pebble Beach",
+      "country": "USA",
+      "designer": "Jack Neville",
+      "year_built": 1919,
+      "par": 72,
+      "yardage": 7051,
+      "course_rating": 75.5,
+      "slope_rating": 145,
+      "number_of_holes": 18,
+      "region": "North America",
+      "reference_scores": {
+        "base_difficulty": 17.5,
+        "strategy_score": 18.0,
+        "hazard_score": 13.5,
+        "physical_score": 15.0,
+        "immersion_score": 18.7,
+        "total_score": 82.7
+      }
+    },
+    {
+      "id": 3,
+      "name": "St Andrews Old Course",
+      "city": "St Andrews",
+      "country": "Scotland",
+      "designer": "Old Tom Morris",
+      "year_built": 1552,
+      "par": 72,
+      "yardage": 7313,
+      "course_rating": 73.1,
+      "slope_rating": 132,
+      "number_of_holes": 18,
+      "region": "Europe",
+      "reference_scores": {
+        "base_difficulty": 13.8,
+        "strategy_score": 18.0,
+        "hazard_score": 12.0,
+        "physical_score": 13.6,
+        "immersion_score": 18.0,
+        "total_score": 75.4
+      }
+    },
+    {
+      "id": 4,
+      "name": "Cypress Point Club",
+      "city": "Pebble Beach",
+      "country": "USA",
+      "designer": "Alister MacKenzie",
+      "year_built": 1928,
+      "par": 72,
+      "yardage": 6536,
+      "course_rating": 72.5,
+      "slope_rating": 136,
+      "number_of_holes": 18,
+      "region": "North America",
+      "reference_scores": null
+    },
+    {
+      "id": 5,
+      "name": "Royal Melbourne West",
+      "city": "Melbourne",
+      "country": "Australia",
+      "designer": "Alister MacKenzie",
+      "year_built": 1931,
+      "par": 72,
+      "yardage": 7055,
+      "course_rating": 74.5,
+      "slope_rating": 138,
+      "number_of_holes": 18,
+      "region": "Australia",
+      "reference_scores": null
+    }
+  ],
+  "metadata": {
+    "version": "1.0.0",
+    "generated": "2026-03-16",
+    "total_courses": 5,
+    "regions": ["North America", "Europe", "Australia"],
+    "note": "Reference scores are pre-computed estimates for dev/testing. Actual scores depend on full obstacle/strategy/environment/experience evaluation inputs."
+  }
+}
